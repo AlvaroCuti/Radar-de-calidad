@@ -49,7 +49,7 @@ const candado = `<svg class="candado" viewBox="0 0 24 24" aria-label="Plazo mín
 function lineas(series, alto = 150) {
   // series: [{puntos:[[x,y]], color, ancho, relleno}]
   const todos = series.flatMap(s => s.puntos);
-  if (todos.length < 2) return `<div class="vacio">Aún no hay suficiente historia</div>`;
+  if (Math.max(...series.map(s => s.puntos.length)) < 2) return `<div class="vacio" style="height:${alto}px;display:grid;place-items:center">La gráfica se irá llenando cada día</div>`;
   const xs = todos.map(p => p[0]), ys = todos.map(p => p[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   const ancho = 340, pad = 6, h = alto - 2 * pad, rango = (y1 - y0) || 1;

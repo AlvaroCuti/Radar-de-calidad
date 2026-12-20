@@ -408,7 +408,7 @@
    "puntos": {
     "calidad": 59,
     "valoracion": 90,
-    "momentum": 14,
+    "momentum": 15,
     "analistas": 30,
     "fondos": null,
     "total": 59
@@ -442,7 +442,7 @@
    "puntos": {
     "calidad": 53,
     "valoracion": 97,
-    "momentum": 39,
+    "momentum": 38,
     "analistas": 59,
     "fondos": null,
     "total": 66
@@ -771,7 +771,7 @@
    "puntos": {
     "calidad": 28,
     "valoracion": 52,
-    "momentum": 59,
+    "momentum": 58,
     "analistas": 55,
     "fondos": null,
     "total": 44
@@ -1622,10 +1622,10 @@
    "puntos": {
     "calidad": 58,
     "valoracion": 77,
-    "momentum": 27,
+    "momentum": null,
     "analistas": 53,
     "fondos": null,
-    "total": 58
+    "total": 65
    },
    "precio": 61.82,
    "potencial": 0.16953849886768046,
@@ -1805,7 +1805,7 @@
    "puntos": {
     "calidad": 61,
     "valoracion": 65,
-    "momentum": 24,
+    "momentum": 25,
     "analistas": 8,
     "fondos": null,
     "total": 50
@@ -2192,10 +2192,10 @@
    "puntos": {
     "calidad": 61,
     "valoracion": 64,
-    "momentum": 48,
+    "momentum": 47,
     "analistas": 39,
     "fondos": null,
-    "total": 58
+    "total": 57
    },
    "precio": 391.0,
    "potencial": 0.08902685421994905,
@@ -2769,7 +2769,7 @@
    "puntos": {
     "calidad": 46,
     "valoracion": 78,
-    "momentum": 36,
+    "momentum": 35,
     "analistas": 71,
     "fondos": null,
     "total": 58
@@ -3338,7 +3338,7 @@
    "puntos": {
     "calidad": null,
     "valoracion": 62,
-    "momentum": 68,
+    "momentum": 67,
     "analistas": 71,
     "fondos": null,
     "total": 65
@@ -3815,7 +3815,7 @@
    "puntos": {
     "calidad": null,
     "valoracion": 47,
-    "momentum": 40,
+    "momentum": 39,
     "analistas": 77,
     "fondos": null,
     "total": 51
@@ -4071,7 +4071,7 @@
    "puntos": {
     "calidad": 62,
     "valoracion": 48,
-    "momentum": 66,
+    "momentum": 65,
     "analistas": 53,
     "fondos": null,
     "total": 57
@@ -5437,7 +5437,7 @@
    "puntos": {
     "calidad": 40,
     "valoracion": 10,
-    "momentum": 86,
+    "momentum": 85,
     "analistas": 55,
     "fondos": null,
     "total": 39
@@ -6986,7 +6986,7 @@
    "puntos": {
     "calidad": 50,
     "valoracion": 88,
-    "momentum": 29,
+    "momentum": 28,
     "analistas": 67,
     "fondos": null,
     "total": 61
@@ -8338,7 +8338,7 @@
    "puntos": {
     "calidad": 31,
     "valoracion": 80,
-    "momentum": 41,
+    "momentum": 40,
     "analistas": 26,
     "fondos": null,
     "total": 48
@@ -9023,7 +9023,7 @@
     "momentum": 52,
     "analistas": 53,
     "fondos": null,
-    "total": 60
+    "total": 59
    },
    "precio": 46.53,
    "potencial": 0.097879541918374,
@@ -9185,7 +9185,7 @@
    "puntos": {
     "calidad": 43,
     "valoracion": 83,
-    "momentum": 56,
+    "momentum": 55,
     "analistas": 53,
     "fondos": null,
     "total": 60
@@ -9406,7 +9406,7 @@
    "puntos": {
     "calidad": 58,
     "valoracion": 59,
-    "momentum": 38,
+    "momentum": 37,
     "analistas": 52,
     "fondos": null,
     "total": 54
@@ -9471,7 +9471,7 @@
    "puntos": {
     "calidad": 44,
     "valoracion": 8,
-    "momentum": 46,
+    "momentum": 45,
     "analistas": 82,
     "fondos": null,
     "total": 36
@@ -9602,7 +9602,7 @@
    "puntos": {
     "calidad": 40,
     "valoracion": 0,
-    "momentum": 67,
+    "momentum": 66,
     "analistas": 84,
     "fondos": null,
     "total": 36
@@ -10836,7 +10836,7 @@
     "momentum": 44,
     "analistas": 51,
     "fondos": null,
-    "total": 54
+    "total": 53
    },
    "precio": 227.5,
    "potencial": 0.12259912087912084,
@@ -11223,7 +11223,7 @@
    "puntos": {
     "calidad": 52,
     "valoracion": 2,
-    "momentum": 50,
+    "momentum": 49,
     "analistas": 89,
     "fondos": null,
     "total": 39
@@ -12213,7 +12213,7 @@
    "puntos": {
     "calidad": 49,
     "valoracion": 53,
-    "momentum": 57,
+    "momentum": 56,
     "analistas": 22,
     "fondos": null,
     "total": 49
@@ -12275,7 +12275,7 @@
    "puntos": {
     "calidad": 22,
     "valoracion": null,
-    "momentum": 49,
+    "momentum": 48,
     "analistas": 26,
     "fondos": null,
     "total": 29
@@ -12411,7 +12411,7 @@
     "momentum": 62,
     "analistas": 67,
     "fondos": null,
-    "total": 40
+    "total": 39
    },
    "precio": 142.39,
    "potencial": -0.27792671832203597,
@@ -12638,7 +12638,7 @@
    "puntos": {
     "calidad": 44,
     "valoracion": 47,
-    "momentum": 77,
+    "momentum": 76,
     "analistas": 47,
     "fondos": null,
     "total": 51
@@ -13859,7 +13859,7 @@
    "puntos": {
     "calidad": 56,
     "valoracion": 56,
-    "momentum": 47,
+    "momentum": 46,
     "analistas": 75,
     "fondos": null,
     "total": 56
@@ -14910,7 +14910,7 @@
    "puntos": {
     "calidad": 41,
     "valoracion": 67,
-    "momentum": 28,
+    "momentum": 27,
     "analistas": 63,
     "fondos": null,
     "total": 50
@@ -15468,7 +15468,7 @@
     "momentum": 12,
     "analistas": 63,
     "fondos": null,
-    "total": 28
+    "total": 29
    },
    "precio": 19.51,
    "potencial": -0.010219598320404755,
@@ -19966,7 +19966,7 @@
    "puntos": {
     "calidad": 60,
     "valoracion": 63,
-    "momentum": 31,
+    "momentum": 30,
     "analistas": 30,
     "fondos": null,
     "total": 53
@@ -20134,7 +20134,7 @@
    "puntos": {
     "calidad": 48,
     "valoracion": 57,
-    "momentum": 58,
+    "momentum": 57,
     "analistas": 9,
     "fondos": null,
     "total": 48
@@ -20777,7 +20777,7 @@
    "puntos": {
     "calidad": 68,
     "valoracion": 39,
-    "momentum": 37,
+    "momentum": 36,
     "analistas": 75,
     "fondos": null,
     "total": 54
@@ -20951,7 +20951,7 @@
     "momentum": 81,
     "analistas": 45,
     "fondos": null,
-    "total": 52
+    "total": 51
    },
    "precio": 154.68,
    "potencial": -0.08630818899391524,
@@ -21461,7 +21461,7 @@
    "puntos": {
     "calidad": 41,
     "valoracion": 99,
-    "momentum": 32,
+    "momentum": 31,
     "analistas": 39,
     "fondos": null,
     "total": 58
@@ -21892,7 +21892,7 @@
    "puntos": {
     "calidad": 60,
     "valoracion": null,
-    "momentum": 23,
+    "momentum": 24,
     "analistas": 88,
     "fondos": null,
     "total": 55
@@ -22736,7 +22736,7 @@
    "puntos": {
     "calidad": 66,
     "valoracion": 60,
-    "momentum": 30,
+    "momentum": 29,
     "analistas": 39,
     "fondos": null,
     "total": 55
@@ -22773,7 +22773,7 @@
     "momentum": 44,
     "analistas": 85,
     "fondos": null,
-    "total": 66
+    "total": 65
    },
    "precio": 347.28,
    "potencial": 0.3403094909007143,
@@ -23378,7 +23378,7 @@
    "puntos": {
     "calidad": 81,
     "valoracion": 33,
-    "momentum": 76,
+    "momentum": 75,
     "analistas": 36,
     "fondos": null,
     "total": 59

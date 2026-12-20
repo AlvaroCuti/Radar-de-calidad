@@ -11,7 +11,7 @@ App que imita las apps de «acciones infravaloradas» (estilo Seeking Alpha Alph
 
 ## Cómo funciona en producción
 - `.github/workflows/revisar.yml`: cada día laborable a las 22:30 UTC (y en `push` de código o a mano con «Run workflow», opción `forzar`) ejecuta `revisar.py` (descarga + revisión si toca) y `exportar.py` (web estática en `docs/`), y hace commit de `datos/` y `docs/` como `radar-bot`.
-- GitHub Pages sirve `docs/` en https://alvarocuti.github.io/Radar-de-calidad/ (la R mayúscula importa). Hay que activarlo en Settings → Pages → main /docs si aún no lo está.
+- GitHub Pages sirve `docs/` en https://alvarocuti.github.io/Radar-de-calidad/ (la R mayúscula importa). Activado el 20-dic-2026 (main /docs); cada push a main lanza «pages build and deployment».
 - `datos/ultimo_registro.txt` guarda la salida de la última ejecución: léelo para depurar (los logs de Actions piden autenticación).
 - `datos/empresas/*.json` es la caché de fundamentales (caduca a los 7 días). No la borres sin motivo: volver a descargarla tarda.
 
@@ -44,6 +44,8 @@ App que imita las apps de «acciones infravaloradas» (estilo Seeking Alpha Alph
 ## Estado (20-dic-2026)
 - Primera selección hecha con datos del 18-dic: 747 acciones analizadas, 72 pasan los filtros, 11 en cartera, 27 % en liquidez. Próxima revisión: 1-ene-2027.
 - **Fondos 13F no funcionan desde GitHub Actions**: la SEC devuelve 403 a esas conexiones. No intentes esquivarlo (ni cambiando el User-Agent ni con proxies). Alternativas a valorar con Álvaro: rellenar `datos/fondos_manual.json` o ejecutar la parte de fondos desde su ordenador y subir el resultado.
+- `motor.revisar()` no repite una revisión con la misma fecha de datos (un «forzar» el mismo día no hace nada).
+- Widget de Android «Radar de calidad» (artifact de Claude) lee `docs/data/resumen.json` y `serie.json` desde raw.githubusercontent.com: no cambies esas rutas ni sus claves sin actualizar el widget.
 - Pendiente de decidir: si se suaviza el valor razonable cuando los métodos discrepan mucho (p. ej. DECK, ADBE con potenciales > 100 %).
 
 ## Cómo trabajar aquí

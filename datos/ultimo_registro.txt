@@ -1,36 +1,34 @@
-[18:42:04] Preparando el universo de acciones
-[18:42:04] Universo: 749 acciones
+[19:37:38] Preparando el universo de acciones
+[19:37:38] Universo: 749 acciones
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
-[18:42:31] Fundamentales 1/2
-[18:42:31] Fundamentales 2/2
+[19:38:04] Fundamentales 1/2
+[19:38:04] Fundamentales 2/2
   Sin datos de 2 acciones (se reintentarán en la próxima ejecución)
-[18:42:31] Descargando precios y tipos de cambio
-
-1 Failed download:
-['AMS.MC']: OperationalError('database is locked')
-[18:43:22] Consultando las carteras de las gestoras
+[19:38:04] Descargando precios y tipos de cambio
+[19:38:34] Consultando las carteras de las gestoras
   Aviso: no se pudo consultar la SEC: HTTPError 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/cik-lookup-data.txt
   Gestoras localizadas en la SEC: 0/12
-[18:43:22] Carteras de fondos 1/12
-[18:43:22] Carteras de fondos 2/12
-[18:43:22] Carteras de fondos 3/12
-[18:43:22] Carteras de fondos 4/12
-[18:43:22] Carteras de fondos 5/12
-[18:43:22] Carteras de fondos 6/12
-[18:43:22] Carteras de fondos 7/12
-[18:43:22] Carteras de fondos 8/12
-[18:43:22] Carteras de fondos 9/12
-[18:43:22] Carteras de fondos 10/12
-[18:43:22] Carteras de fondos 11/12
-[18:43:22] Carteras de fondos 12/12
+[19:38:34] Carteras de fondos 1/12
+[19:38:34] Carteras de fondos 2/12
+[19:38:34] Carteras de fondos 3/12
+[19:38:34] Carteras de fondos 4/12
+[19:38:34] Carteras de fondos 5/12
+[19:38:34] Carteras de fondos 6/12
+[19:38:34] Carteras de fondos 7/12
+[19:38:34] Carteras de fondos 8/12
+[19:38:34] Carteras de fondos 9/12
+[19:38:34] Carteras de fondos 10/12
+[19:38:34] Carteras de fondos 11/12
+[19:38:34] Carteras de fondos 12/12
   Aviso: ninguna cartera 13F descargada; se reintentará en la próxima ejecución
-[18:43:22] Evaluando calidad y valoración
-[18:43:22] Listo
+[19:38:34] Evaluando calidad y valoración
+[19:38:34] Revisando la cartera
+[19:38:34] Listo
 
-Hoy no toca revisión: datos actualizados.
-Tiempo: 1 min
+Revisión del 2026-12-18: 0 entran, 0 salen, 72 de 747 pasan los filtros.
+Tiempo: 0 min

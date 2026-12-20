@@ -124,6 +124,7 @@ def actualizar(fichas: dict, progreso=None) -> dict:
     except Exception as e:  # noqa: BLE001
         print("  Aviso: no se pudo consultar la SEC:", e)
         ciks = {}
+    print(f"  Gestoras localizadas en la SEC: {sum(1 for v in ciks.values() if v)}/{len(config.GESTORAS_13F)}")
     for i, g in enumerate(config.GESTORAS_13F):
         dato = ciks.get(g)
         if progreso:

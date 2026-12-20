@@ -27,12 +27,16 @@ def base(ficha, m, mercado, fecha) -> dict:
     deuda_neta = eur((_ultimo(a["deuda"]) or 0) - (_ultimo(a["caja"]) or 0))
     acciones = _ultimo(a["acciones"])
     ebit = eur(_ultimo(a["ebit"]))
+    neto = eur(_ultimo(a["neto"]))
+    patrimonio = eur(_ultimo(a["patrimonio"]))
     cap = m["cap_eur"]
     ev = cap + deuda_neta if cap is not None and deuda_neta is not None else None
     return {
         "fcf": fcf_norm, "ebit": ebit, "deuda_neta": deuda_neta, "acciones": acciones, "cap": cap, "ev": ev,
         "ev_ebit": ev / ebit if ev and ebit and ebit > 0 else None,
         "p_fcf": cap / fcf_norm if cap and fcf_norm and fcf_norm > 0 else None,
+        "neto": neto, "patrimonio": patrimonio,
+        "per": cap / neto if cap and neto and neto > 0 else None,
     }
 
 
@@ -40,7 +44,9 @@ def medianas_sector(bases: dict, fichas: dict) -> dict:
     por_sector = {}
     for tk, b in bases.items():
         s = fichas[tk].get("sector") or "?"
-        d = por_sector.setdefault(s, {"ev_ebit": [], "p_fcf": []})
+        d = por_sector.setdefault(s, {"ev_ebit": [], "p_fcf": [], "per": []})
+        if b["per"] and 3 < b["per"] < 60:
+            d["per"].append(b["per"])
         if b["ev_ebit"] and 2 < b["ev_ebit"] < 80:
             d["ev_ebit"].append(b["ev_ebit"])
         if b["p_fcf"] and 2 < b["p_fcf"] < 100:
@@ -74,6 +80,21 @@ def multiplos(b, med):
     return sum(precios) / len(precios) if precios else None
 
 
+def valor_libros(b, roe):
+    """Para bancos y aseguradoras: valor en libros ajustado por su rentabilidad, P/VC = (ROE - g) / (r - g)."""
+    if not b["patrimonio"] or b["patrimonio"] <= 0 or not b["acciones"] or roe is None:
+        return None
+    r, g = config.TASA_DESCUENTO + 0.01, 0.03
+    roe = min(max(roe, 0.0), 0.25)
+    return b["patrimonio"] * max(roe - g, 0) / (r - g) / b["acciones"]
+
+
+def per_sector(b, med):
+    if not med or not med.get("per") or not b["neto"] or b["neto"] <= 0 or not b["acciones"]:
+        return None
+    return med["per"] * b["neto"] / b["acciones"]
+
+
 def analistas(ficha, mercado, fecha):
     if (ficha.get("n_analistas") or 0) < config.MIN_ANALISTAS or not ficha.get("objetivo_medio"):
         return None
@@ -84,12 +105,15 @@ def valorar(ficha, m, b, med, mercado, fecha) -> dict:
     precio_eur = m["precio_eur"]
     crec = min(x for x in (m["crecimiento_ventas"], m["crecimiento_fcf"]) if x is not None) \
         if any(x is not None for x in (m["crecimiento_ventas"], m["crecimiento_fcf"])) else None
-    metodos = {"dcf": dcf(b, crec), "multiplos": multiplos(b, med), "analistas": analistas(ficha, mercado, fecha)}
-    # el DCF por acción sale de acciones del balance; si hay varias clases puede desviarse mucho
-    if metodos["dcf"] and precio_eur and not (0.15 < metodos["dcf"] / precio_eur < 6):
-        metodos["dcf"] = None
-    if metodos["multiplos"] and precio_eur and not (0.15 < metodos["multiplos"] / precio_eur < 6):
-        metodos["multiplos"] = None
+    if ficha.get("sector") in config.SECTORES_FINANCIEROS:
+        # la caja libre y el EBIT no sirven para valorar bancos ni aseguradoras
+        metodos = {"valor_libros": valor_libros(b, m.get("roe_medio")), "per": per_sector(b, med),
+                   "analistas": analistas(ficha, mercado, fecha)}
+    else:
+        metodos = {"dcf": dcf(b, crec), "multiplos": multiplos(b, med), "analistas": analistas(ficha, mercado, fecha)}
+    for k in ("dcf", "multiplos", "valor_libros", "per"):
+        if metodos.get(k) and precio_eur and not (0.15 < metodos[k] / precio_eur < 6):
+            metodos[k] = None
     vals = [v for v in metodos.values() if v and v > 0]
     salida = {"metodos": metodos, "valor_razonable": None, "potencial": None, "bajo": None, "alto": None,
               "discrepancia": False, "precio_eur": precio_eur}

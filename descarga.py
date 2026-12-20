@@ -136,16 +136,17 @@ def actualizar_fundamentales(tickers, progreso=None, forzar=False) -> dict:
             fichas[tk] = f
         else:
             pendientes.append((tk, f))
-    hechos = 0
+    hechos, fallos = 0, []
 
     def tarea(tk):
         for intento in range(3):
             try:
+                time.sleep(0.3)
                 return fundamentales(tk)
-            except Exception as e:  # noqa: BLE001
-                if "sin" in str(e) or intento == 2:
+            except Exception:  # noqa: BLE001  Yahoo limita las peticiones: se espera y se reintenta
+                if intento == 2:
                     raise
-                time.sleep(2 * (intento + 1))
+                time.sleep(8 * (intento + 1))
 
     with ThreadPoolExecutor(max_workers=config.HILOS_DESCARGA) as ex:
         futuros = {ex.submit(tarea, tk): (tk, vieja) for tk, vieja in pendientes}
@@ -157,10 +158,13 @@ def actualizar_fundamentales(tickers, progreso=None, forzar=False) -> dict:
                 almacen.escribir_ruta(config.EMPRESAS / f"{tk}.json", ficha)
                 fichas[tk] = ficha
             except Exception:  # noqa: BLE001
+                fallos.append(tk)
                 if vieja:
                     fichas[tk] = vieja
             if progreso:
                 progreso(f"Fundamentales {hechos}/{len(pendientes)}")
+    if fallos:
+        print(f"  Sin datos de {len(fallos)} acciones (se reintentarán en la próxima ejecución)")
     return fichas
 
 

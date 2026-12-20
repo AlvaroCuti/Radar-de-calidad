@@ -57,7 +57,7 @@ MIN_ANALISTAS = 5
 
 # --- Descarga -----------------------------------------------------------------
 DIAS_CADUCIDAD_FUNDAMENTALES = 7
-HILOS_DESCARGA = 6
+HILOS_DESCARGA = 3
 # La SEC pide identificarse con un nombre y un correo. Pon el tuyo.
 import os
 SEC_USER_AGENT = os.environ.get("SEC_USER_AGENT", "RadarCalidad AlvaroCuti@users.noreply.github.com")

@@ -44,7 +44,8 @@ def _ciks(sesion) -> dict:
                    headers={"User-Agent": config.SEC_USER_AGENT}, timeout=120, stream=True)
     r.raise_for_status()
     candidatos = {g: [] for g in faltan}
-    for linea in r.iter_lines(decode_unicode=True):
+    for bruto in r.iter_lines():
+        linea = bruto.decode("latin-1") if isinstance(bruto, bytes) else bruto
         if not linea or ":" not in linea:
             continue
         partes = linea.rstrip(":").rsplit(":", 1)

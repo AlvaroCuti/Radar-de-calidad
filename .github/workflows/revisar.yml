@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # siempre la última versión, con los datos de la ejecución anterior
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -43,5 +45,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A datos docs
           git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
-          git pull --rebase -X ours origin main || true
+          git pull --rebase -X theirs origin main || true
           git push

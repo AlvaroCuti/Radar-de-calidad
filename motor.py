@@ -183,6 +183,9 @@ def revisar(analisis: dict, mercado, fichas: dict, fecha: str) -> dict:
     cartera = almacen.leer("cartera.json") or cartera_vacia(fecha)
     revisiones = almacen.leer("revisiones.json", []) or []
     historial = almacen.leer("picks.json", []) or []
+    if revisiones and revisiones[-1]["fecha"] == fecha:
+        print("  Ya hay una revisión con los datos de", fecha, "- no se repite")
+        return revisiones[-1]
     primera = not revisiones
     pasaban = set(revisiones[-1]["pasan"]) if revisiones else None
     N = config.MAX_POSICIONES

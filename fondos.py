@@ -122,7 +122,7 @@ def actualizar(fichas: dict, progreso=None) -> dict:
     try:
         ciks = _ciks(sesion)
     except Exception as e:  # noqa: BLE001
-        print("  Aviso: no se pudo consultar la SEC:", e)
+        print("  Aviso: no se pudo consultar la SEC:", type(e).__name__, str(e)[:300])
         ciks = {}
     print(f"  Gestoras localizadas en la SEC: {sum(1 for v in ciks.values() if v)}/{len(config.GESTORAS_13F)}")
     for i, g in enumerate(config.GESTORAS_13F):
@@ -159,6 +159,11 @@ def actualizar(fichas: dict, progreso=None) -> dict:
             if tk:
                 por_accion.setdefault(tk, []).append({"gestora": fondo, "peso": None, "cambio": "igual",
                                                       "fecha": d.get("fecha"), "fuente": "manual"})
+    if not gestoras:
+        print("  Aviso: ninguna cartera 13F descargada; se reintentará en la próxima ejecución")
+    almacen.escribir("fondos.json", {"actualizado": datetime.now().isoformat(timespec="seconds") if gestoras else "2000-01-01T00:00:00",
+                                     "gestoras": gestoras, "por_accion": por_accion})
+    return por_accion
     almacen.escribir("fondos.json", {"actualizado": datetime.now().isoformat(timespec="seconds"),
                                      "gestoras": gestoras, "por_accion": por_accion})
     return por_accion

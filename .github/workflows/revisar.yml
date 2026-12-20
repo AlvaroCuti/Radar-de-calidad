@@ -36,7 +36,9 @@ jobs:
       - name: Descargar datos y revisar si toca
         env:
           SEC_USER_AGENT: "RadarCalidad AlvaroCuti@users.noreply.github.com"
-        run: python revisar.py ${{ inputs.forzar && '--forzar' || '' }}
+        run: |
+          set -o pipefail
+          python revisar.py ${{ inputs.forzar && '--forzar' || '' }} 2>&1 | tee datos/ultimo_registro.txt
       - name: Generar la web
         run: python exportar.py
       - name: Guardar resultados

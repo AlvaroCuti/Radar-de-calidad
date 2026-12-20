@@ -1,0 +1,47 @@
+name: Revisar cartera
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # cada día laborable a las 23:30 (hora de Madrid en invierno), tras el cierre de EE. UU.
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Hacer la revisión hoy aunque no sea día 1 ni 15"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["*.py", "web/**", "requirements.txt", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: revisar
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Descargar datos y revisar si toca
+        env:
+          SEC_USER_AGENT: "RadarCalidad AlvaroCuti@users.noreply.github.com"
+        run: python revisar.py ${{ inputs.forzar && '--forzar' || '' }}
+      - name: Generar la web
+        run: python exportar.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A datos docs
+          git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
+          git pull --rebase -X ours origin main || true
+          git push

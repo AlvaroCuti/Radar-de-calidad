@@ -1,0 +1,4 @@
+{
+  "_instrucciones": "Añade aquí fondos europeos con su cartera publicada (informes de la CNMV o de la gestora). Clave: nombre del fondo. 'acciones': tickers de Yahoo (p. ej. NOVO-B.CO) o nombres de empresa. Borra el ejemplo.",
+  "Ejemplo Fondo Global": {"fecha": "2026-09-30", "acciones": []}
+}

@@ -1,0 +1,2 @@
+{"name": "Radar de calidad", "short_name": "Radar", "start_url": "/", "display": "standalone",
+ "background_color": "#0F1A17", "theme_color": "#0F1A17", "icons": [{"src": "icono.svg", "sizes": "any", "type": "image/svg+xml"}]}

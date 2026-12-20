@@ -12,7 +12,7 @@ import almacen
 import config
 import vistas
 
-REPO = "AlvaroCuti/radar-de-calidad"
+REPO = "AlvaroCuti/Radar-de-calidad"
 
 
 def _guardar(ruta, datos):

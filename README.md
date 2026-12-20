@@ -6,7 +6,7 @@ App local (Python + web con diseño de app móvil) que cada 15 días selecciona 
 
 ## En el móvil, sin ordenador (GitHub)
 
-El repositorio trae un flujo de GitHub Actions (`.github/workflows/revisar.yml`) que cada día laborable a las 23:30 descarga los datos, revisa la cartera si es día 1 o 15 y regenera la web en `docs/`. GitHub Pages la publica en **https://alvarocuti.github.io/radar-de-calidad/**.
+El repositorio trae un flujo de GitHub Actions (`.github/workflows/revisar.yml`) que cada día laborable a las 23:30 descarga los datos, revisa la cartera si es día 1 o 15 y regenera la web en `docs/`. GitHub Pages la publica en **https://alvarocuti.github.io/Radar-de-calidad/**.
 
 - Activar Pages (una vez): en el repositorio, *Settings → Pages → Build and deployment → Deploy from a branch → main / docs → Save*.
 - Revisar en el momento: pestaña *Actions → Revisar cartera → Run workflow* (marca «forzar» para revisar aunque no sea día 1 o 15). El botón de actualizar de la app lleva ahí.

@@ -249,7 +249,9 @@ async function abrirAccion(tk) {
   const p = a.puntos || {};
   const serie = (a.serie || []).map(([f, v]) => [new Date(f).getTime(), v]);
   const rent1a = serie.length > 1 ? serie.at(-1)[1] / serie[0][1] - 1 : null;
-  const metodos = { dcf: "Flujo de caja descontado", multiplos: "Múltiplos de su sector", analistas: "Objetivo de analistas" };
+  const NOMBRES = { dcf: "Flujo de caja descontado", multiplos: "Múltiplos de su sector", valor_libros: "Valor en libros ajustado por ROE",
+    per: "PER medio de su sector", analistas: "Objetivo de analistas" };
+  const metodos = Object.fromEntries(Object.keys(a.metodos || { dcf: 0, multiplos: 0, analistas: 0 }).map(k => [k, NOMBRES[k] || k]));
   const factor = a.precio && a.precio_eur ? a.precio / a.precio_eur : 1;
   $("#hojaCuerpo").innerHTML = `
     <div class="tarjeta">

@@ -1,33 +1,33 @@
-[02:44:56] Preparando el universo de acciones
-[02:44:56] Universo: 749 acciones
+[02:52:22] Preparando el universo de acciones
+[02:52:22] Universo: 749 acciones
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
-[02:45:22] Fundamentales 1/2
-[02:45:22] Fundamentales 2/2
+[02:52:48] Fundamentales 1/2
+[02:52:49] Fundamentales 2/2
   Sin datos de 2 acciones (se reintentarán en la próxima ejecución)
-[02:45:22] Descargando precios y tipos de cambio
-[02:45:50] Consultando las carteras de las gestoras
+[02:52:49] Descargando precios y tipos de cambio
+[02:53:26] Consultando las carteras de las gestoras
   Aviso: no se pudo consultar la SEC: HTTPError 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/cik-lookup-data.txt
   Gestoras localizadas en la SEC: 0/12
-[02:45:50] Carteras de fondos 1/12
-[02:45:50] Carteras de fondos 2/12
-[02:45:50] Carteras de fondos 3/12
-[02:45:50] Carteras de fondos 4/12
-[02:45:50] Carteras de fondos 5/12
-[02:45:50] Carteras de fondos 6/12
-[02:45:50] Carteras de fondos 7/12
-[02:45:50] Carteras de fondos 8/12
-[02:45:50] Carteras de fondos 9/12
-[02:45:50] Carteras de fondos 10/12
-[02:45:50] Carteras de fondos 11/12
-[02:45:50] Carteras de fondos 12/12
+[02:53:26] Carteras de fondos 1/12
+[02:53:26] Carteras de fondos 2/12
+[02:53:26] Carteras de fondos 3/12
+[02:53:26] Carteras de fondos 4/12
+[02:53:26] Carteras de fondos 5/12
+[02:53:26] Carteras de fondos 6/12
+[02:53:26] Carteras de fondos 7/12
+[02:53:26] Carteras de fondos 8/12
+[02:53:26] Carteras de fondos 9/12
+[02:53:26] Carteras de fondos 10/12
+[02:53:26] Carteras de fondos 11/12
+[02:53:26] Carteras de fondos 12/12
   Aviso: ninguna cartera 13F descargada; se reintentará en la próxima ejecución
-[02:45:50] Evaluando calidad y valoración
-[02:45:50] Listo
+[02:53:26] Evaluando calidad y valoración
+[02:53:27] Listo
 
 Hoy no toca revisión: datos actualizados.
-Tiempo: 0 min
+Tiempo: 1 min

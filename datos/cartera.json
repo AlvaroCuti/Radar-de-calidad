@@ -18,10 +18,10 @@
    "potencial_entrada": 0.401518741025642,
    "puntos_entrada": 74,
    "motivo": "Rentabiliza su patrimonio al 21 % de media. Cotiza un 40 % por debajo de su valor razonable estimado.",
-   "precio_actual": 141.79,
-   "precio_actual_eur": 132.47687564234326,
-   "valor_eur": 684.7829251050025,
-   "rentabilidad": 0.027174387657503907
+   "precio_actual": 142.88,
+   "precio_actual_eur": 133.84543325526934,
+   "valor_eur": 691.8571022458068,
+   "rentabilidad": 0.037785653368710426
   },
   {
    "ticker": "UCG.MI",
@@ -38,10 +38,10 @@
    "potencial_entrada": 0.22766878442492322,
    "puntos_entrada": 72,
    "motivo": "Rentabiliza su patrimonio al 14 % de media. Cotiza un 23 % por debajo de su valor razonable estimado.",
-   "precio_actual": 80.45,
-   "precio_actual_eur": 80.45,
-   "valor_eur": 677.0175881511403,
-   "rentabilidad": 0.015526382226710433
+   "precio_actual": 81.77,
+   "precio_actual_eur": 81.77,
+   "valor_eur": 688.1258941344778,
+   "rentabilidad": 0.03218884120171661
   },
   {
    "ticker": "ACGL",
@@ -58,10 +58,10 @@
    "potencial_entrada": 0.5028100939885971,
    "puntos_entrada": 71,
    "motivo": "Rentabiliza su patrimonio al 19 % de media. Cotiza un 50 % por debajo de su valor razonable estimado.",
-   "precio_actual": 102.37,
-   "precio_actual_eur": 95.64608053816687,
-   "valor_eur": 682.9544467212753,
-   "rentabilidad": 0.024431670081912937
+   "precio_actual": 103.32,
+   "precio_actual_eur": 96.78688524590164,
+   "valor_eur": 691.1002865048212,
+   "rentabilidad": 0.03665042975723165
   },
   {
    "ticker": "NXT.L",
@@ -78,10 +78,10 @@
    "potencial_entrada": 0.17704215681207414,
    "puntos_entrada": 71,
    "motivo": "Rentabiliza su capital al 37 % (ROIC medio) y convierte en caja el 112 % de su beneficio. Cotiza un 18 % por debajo de su valor razonable estimado.",
-   "precio_actual": 14915.0,
-   "precio_actual_eur": 178.3450914743513,
-   "valor_eur": 669.1081861956204,
-   "rentabilidad": 0.003662279293430881
+   "precio_actual": 14995.0,
+   "precio_actual_eur": 179.1303309043125,
+   "valor_eur": 672.0542169855185,
+   "rentabilidad": 0.00808132547827789
   },
   {
    "ticker": "DECK",
@@ -98,10 +98,10 @@
    "potencial_entrada": 1.1450934291918684,
    "puntos_entrada": 68,
    "motivo": "Rentabiliza su capital al 36 % (ROIC medio) y convierte en caja el 105 % de su beneficio, no tiene deuda neta. Cotiza un 115 % por debajo de su valor razonable estimado.",
-   "precio_actual": 75.37,
-   "precio_actual_eur": 70.41950854900496,
-   "valor_eur": 665.4969143455501,
-   "rentabilidad": -0.001754628481674847
+   "precio_actual": 76.37,
+   "precio_actual_eur": 71.54098360655739,
+   "valor_eur": 676.0953721549689,
+   "rentabilidad": 0.014143058232453543
   },
   {
    "ticker": "ADBE",
@@ -118,10 +118,10 @@
    "potencial_entrada": 1.0728621553183504,
    "puntos_entrada": 67,
    "motivo": "Rentabiliza su capital al 31 % (ROIC medio) y convierte en caja el 141 % de su beneficio. Cotiza un 107 % por debajo de su valor razonable estimado.",
-   "precio_actual": 205.06,
-   "precio_actual_eur": 191.59114267027937,
-   "valor_eur": 668.3129526857372,
-   "rentabilidad": 0.0024694290286058074
+   "precio_actual": 209.3,
+   "precio_actual_eur": 196.06557377049182,
+   "valor_eur": 683.920773686722,
+   "rentabilidad": 0.025881160530083047
   },
   {
    "ticker": "MONC.MI",
@@ -138,10 +138,10 @@
    "potencial_entrada": 0.4602621156582223,
    "puntos_entrada": 67,
    "motivo": "Rentabiliza su capital al 19 % (ROIC medio) y convierte en caja el 111 % de su beneficio, no tiene deuda neta. Cotiza un 46 % por debajo de su valor razonable estimado.",
-   "precio_actual": 35.68,
-   "precio_actual_eur": 35.68,
-   "valor_eur": 667.9771599737901,
-   "rentabilidad": 0.0019657399606851644
+   "precio_actual": 35.9,
+   "precio_actual_eur": 35.9,
+   "valor_eur": 672.0958532247495,
+   "rentabilidad": 0.008143779837124443
   },
   {
    "ticker": "NEM.DE",
@@ -158,10 +158,10 @@
    "potencial_entrada": 0.2947661655371945,
    "puntos_entrada": 66,
    "motivo": "Rentabiliza su capital al 19 % (ROIC medio) y convierte en caja el 154 % de su beneficio. Cotiza un 29 % por debajo de su valor razonable estimado.",
-   "precio_actual": 53.55,
-   "precio_actual_eur": 53.55,
-   "valor_eur": 667.2897196261682,
-   "rentabilidad": 0.0009345794392523477
+   "precio_actual": 54.45,
+   "precio_actual_eur": 54.45,
+   "valor_eur": 678.5046728971963,
+   "rentabilidad": 0.017757009345794383
   },
   {
    "ticker": "EME",
@@ -178,10 +178,10 @@
    "potencial_entrada": 0.12097060818686711,
    "puntos_entrada": 62,
    "motivo": "Rentabiliza su capital al 31 % (ROIC medio) y convierte en caja el 116 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 691.94,
-   "precio_actual_eur": 646.4916378585443,
-   "valor_eur": 673.0015391344876,
-   "rentabilidad": 0.00950230870173141
+   "precio_actual": 690.09,
+   "precio_actual_eur": 646.4543325526934,
+   "valor_eur": 672.962704095045,
+   "rentabilidad": 0.009444056142567492
   },
   {
    "ticker": "RYA.IR",
@@ -198,10 +198,10 @@
    "potencial_entrada": 0.1189386900228484,
    "puntos_entrada": 57,
    "motivo": "Rentabiliza su capital al 18 % (ROIC medio) y convierte en caja el 97 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 26.32,
-   "precio_actual_eur": 26.32,
-   "valor_eur": 668.1898959126681,
-   "rentabilidad": 0.0022848438690021844
+   "precio_actual": 26.83,
+   "precio_actual_eur": 26.83,
+   "valor_eur": 681.137344503681,
+   "rentabilidad": 0.02170601675552164
   },
   {
    "ticker": "BR",
@@ -218,10 +218,10 @@
    "potencial_entrada": 0.11586862304840473,
    "puntos_entrada": 52,
    "motivo": "Rentabiliza su capital al 16 % (ROIC medio) y convierte en caja el 122 % de su beneficio. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 196.99,
-   "precio_actual_eur": 184.0512005979632,
-   "valor_eur": 687.5370941871593,
-   "rentabilidad": 0.03130564128073887
+   "precio_actual": 198.3,
+   "precio_actual_eur": 185.7611241217799,
+   "valor_eur": 693.9246420381251,
+   "rentabilidad": 0.04088696305718753
   }
  ]
 }

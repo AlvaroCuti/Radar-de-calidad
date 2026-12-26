@@ -78,10 +78,10 @@
    "potencial_entrada": 0.17704215681207414,
    "puntos_entrada": 71,
    "motivo": "Rentabiliza su capital al 37 % (ROIC medio) y convierte en caja el 112 % de su beneficio. Cotiza un 18 % por debajo de su valor razonable estimado.",
-   "precio_actual": 14995.0,
-   "precio_actual_eur": 179.1303309043125,
-   "valor_eur": 672.0542169855185,
-   "rentabilidad": 0.00808132547827789
+   "precio_actual": 14980.0,
+   "precio_actual_eur": 178.95114084338792,
+   "valor_eur": 671.3819386757632,
+   "rentabilidad": 0.007072908013644907
   },
   {
    "ticker": "DECK",
@@ -198,10 +198,10 @@
    "potencial_entrada": 0.1189386900228484,
    "puntos_entrada": 57,
    "motivo": "Rentabiliza su capital al 18 % (ROIC medio) y convierte en caja el 97 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 26.83,
-   "precio_actual_eur": 26.83,
-   "valor_eur": 681.137344503681,
-   "rentabilidad": 0.02170601675552164
+   "precio_actual": 26.93,
+   "precio_actual_eur": 26.93,
+   "valor_eur": 683.6760599136836,
+   "rentabilidad": 0.025514089870525503
   },
   {
    "ticker": "BR",

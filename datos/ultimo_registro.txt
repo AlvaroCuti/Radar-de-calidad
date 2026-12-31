@@ -1,50 +1,36 @@
-[02:54:32] Preparando el universo de acciones
-[02:54:32] Universo: 749 acciones
+[02:55:52] Preparando el universo de acciones
+[02:55:52] Universo: 749 acciones
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
-[02:54:34] Fundamentales 1/16
-[02:54:34] Fundamentales 2/16
-[02:54:35] Fundamentales 3/16
-[02:54:35] Fundamentales 4/16
-[02:54:36] Fundamentales 5/16
-[02:54:36] Fundamentales 6/16
-[02:54:37] Fundamentales 7/16
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
-[02:54:38] Fundamentales 8/16
-[02:54:39] Fundamentales 9/16
-[02:54:40] Fundamentales 10/16
-[02:54:41] Fundamentales 11/16
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
-[02:54:43] Fundamentales 12/16
-[02:54:43] Fundamentales 13/16
-[02:54:45] Fundamentales 14/16
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
-[02:54:58] Fundamentales 15/16
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
-[02:55:02] Fundamentales 16/16
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AHT.L"}}}
+[02:56:18] Fundamentales 1/2
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ROG.SW"}}}
+[02:56:19] Fundamentales 2/2
   Sin datos de 2 acciones (se reintentarán en la próxima ejecución)
-[02:55:02] Descargando precios y tipos de cambio
+[02:56:19] Descargando precios y tipos de cambio
 
 1 Failed download:
-['APH']: OperationalError('database is locked')
-[02:55:39] Consultando las carteras de las gestoras
+['AENA.MC']: OperationalError('database is locked')
+[02:56:59] Consultando las carteras de las gestoras
   Aviso: no se pudo consultar la SEC: HTTPError 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/cik-lookup-data.txt
   Gestoras localizadas en la SEC: 0/12
-[02:55:39] Carteras de fondos 1/12
-[02:55:39] Carteras de fondos 2/12
-[02:55:39] Carteras de fondos 3/12
-[02:55:39] Carteras de fondos 4/12
-[02:55:39] Carteras de fondos 5/12
-[02:55:39] Carteras de fondos 6/12
-[02:55:39] Carteras de fondos 7/12
-[02:55:39] Carteras de fondos 8/12
-[02:55:39] Carteras de fondos 9/12
-[02:55:39] Carteras de fondos 10/12
-[02:55:39] Carteras de fondos 11/12
-[02:55:39] Carteras de fondos 12/12
+[02:56:59] Carteras de fondos 1/12
+[02:56:59] Carteras de fondos 2/12
+[02:56:59] Carteras de fondos 3/12
+[02:56:59] Carteras de fondos 4/12
+[02:56:59] Carteras de fondos 5/12
+[02:56:59] Carteras de fondos 6/12
+[02:56:59] Carteras de fondos 7/12
+[02:56:59] Carteras de fondos 8/12
+[02:56:59] Carteras de fondos 9/12
+[02:56:59] Carteras de fondos 10/12
+[02:56:59] Carteras de fondos 11/12
+[02:56:59] Carteras de fondos 12/12
   Aviso: ninguna cartera 13F descargada; se reintentará en la próxima ejecución
-[02:55:39] Evaluando calidad y valoración
-[02:55:40] Listo
+[02:56:59] Evaluando calidad y valoración
+[02:56:59] Listo
 
 Hoy no toca revisión: datos actualizados.
 Tiempo: 1 min

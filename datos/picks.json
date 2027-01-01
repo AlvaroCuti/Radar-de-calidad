@@ -152,5 +152,19 @@
   "valor_razonable_entrada": 213.7,
   "puntos_entrada": 52,
   "motivo": "Rentabiliza su capital al 16 % (ROIC medio) y convierte en caja el 122 % de su beneficio. Cotiza un 12 % por debajo de su valor razonable estimado."
+ },
+ {
+  "ticker": "RMD",
+  "nombre": "ResMed Inc.",
+  "sector": "Healthcare",
+  "region": "EE. UU.",
+  "moneda": "USD",
+  "fecha_entrada": "2026-12-31",
+  "precio_entrada": 237.44,
+  "precio_entrada_eur": 224.06341417382276,
+  "potencial_entrada": 0.11525143194070075,
+  "valor_razonable_entrada": 264.8053,
+  "puntos_entrada": 58,
+  "motivo": "Rentabiliza su capital al 20 % (ROIC medio) y convierte en caja el 103 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado."
  }
 ]

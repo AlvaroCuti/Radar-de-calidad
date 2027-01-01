@@ -1,7 +1,7 @@
 {
  "inicio": "2026-12-18",
  "capital_inicial": 10000.0,
- "liquidez": 2666.6666666666665,
+ "liquidez": 1991.474591745648,
  "posiciones": [
   {
    "ticker": "GL",
@@ -18,10 +18,10 @@
    "potencial_entrada": 0.401518741025642,
    "puntos_entrada": 74,
    "motivo": "Rentabiliza su patrimonio al 21 % de media. Cotiza un 40 % por debajo de su valor razonable estimado.",
-   "precio_actual": 141.13,
-   "precio_actual_eur": 132.7782481889171,
-   "valor_eur": 686.3407424447346,
-   "rentabilidad": 0.029511113667102018
+   "precio_actual": 140.89,
+   "precio_actual_eur": 132.95272246862316,
+   "valor_eur": 687.2426131073192,
+   "rentabilidad": 0.03086391966097901
   },
   {
    "ticker": "UCG.MI",
@@ -38,10 +38,10 @@
    "potencial_entrada": 0.22766878442492322,
    "puntos_entrada": 72,
    "motivo": "Rentabiliza su patrimonio al 14 % de media. Cotiza un 23 % por debajo de su valor razonable estimado.",
-   "precio_actual": 82.94,
-   "precio_actual_eur": 82.94,
-   "valor_eur": 697.9718926197088,
-   "rentabilidad": 0.04695783892956329
+   "precio_actual": 83.4,
+   "precio_actual_eur": 83.4,
+   "valor_eur": 701.8429689472356,
+   "rentabilidad": 0.05276445342085334
   },
   {
    "ticker": "ACGL",
@@ -58,10 +58,10 @@
    "potencial_entrada": 0.5028100939885971,
    "puntos_entrada": 71,
    "motivo": "Rentabiliza su patrimonio al 19 % de media. Cotiza un 50 % por debajo de su valor razonable estimado.",
-   "precio_actual": 103.47,
-   "precio_actual_eur": 97.3468811741462,
-   "valor_eur": 695.0989000098232,
-   "rentabilidad": 0.04264835001473477
+   "precio_actual": 103.16,
+   "precio_actual_eur": 97.34830612437482,
+   "valor_eur": 695.1090747717111,
+   "rentabilidad": 0.042663612157566755
   },
   {
    "ticker": "NXT.L",
@@ -78,10 +78,10 @@
    "potencial_entrada": 0.17704215681207414,
    "puntos_entrada": 71,
    "motivo": "Rentabiliza su capital al 37 % (ROIC medio) y convierte en caja el 112 % de su beneficio. Cotiza un 18 % por debajo de su valor razonable estimado.",
-   "precio_actual": 15030.0,
-   "precio_actual_eur": 180.06469390200073,
-   "valor_eur": 675.559723783957,
-   "rentabilidad": 0.013339585675935517
+   "precio_actual": 14940.0,
+   "precio_actual_eur": 179.0722761596548,
+   "valor_eur": 671.8364094497077,
+   "rentabilidad": 0.0077546141745616914
   },
   {
    "ticker": "DECK",
@@ -98,10 +98,10 @@
    "potencial_entrada": 1.1450934291918684,
    "puntos_entrada": 68,
    "motivo": "Rentabiliza su capital al 36 % (ROIC medio) y convierte en caja el 105 % de su beneficio, no tiene deuda neta. Cotiza un 115 % por debajo de su valor razonable estimado.",
-   "precio_actual": 73.45,
-   "precio_actual_eur": 69.103396368426,
-   "valor_eur": 653.0590457327868,
-   "rentabilidad": -0.0204114314008198
+   "precio_actual": 72.54,
+   "precio_actual_eur": 68.4533358497688,
+   "valor_eur": 646.9156732750937,
+   "rentabilidad": -0.029626490087359292
   },
   {
    "ticker": "ADBE",
@@ -118,10 +118,10 @@
    "potencial_entrada": 1.0728621553183504,
    "puntos_entrada": 67,
    "motivo": "Rentabiliza su capital al 31 % (ROIC medio) y convierte en caja el 141 % de su beneficio. Cotiza un 107 % por debajo de su valor razonable estimado.",
-   "precio_actual": 201.79,
-   "precio_actual_eur": 189.84852761313388,
-   "valor_eur": 662.234319832444,
-   "rentabilidad": -0.006648520251333778
+   "precio_actual": 202.2,
+   "precio_actual_eur": 190.8087194489006,
+   "valor_eur": 665.5836846932735,
+   "rentabilidad": -0.0016244729600896068
   },
   {
    "ticker": "MONC.MI",
@@ -138,10 +138,10 @@
    "potencial_entrada": 0.4602621156582223,
    "puntos_entrada": 67,
    "motivo": "Rentabiliza su capital al 19 % (ROIC medio) y convierte en caja el 111 % de su beneficio, no tiene deuda neta. Cotiza un 46 % por debajo de su valor razonable estimado.",
-   "precio_actual": 35.92,
-   "precio_actual_eur": 35.92,
-   "valor_eur": 672.4702798839277,
-   "rentabilidad": 0.00870541982589157
+   "precio_actual": 35.71,
+   "precio_actual_eur": 35.71,
+   "valor_eur": 668.5387999625573,
+   "rentabilidad": 0.002808199943836076
   },
   {
    "ticker": "NEM.DE",
@@ -158,10 +158,10 @@
    "potencial_entrada": 0.2947661655371945,
    "puntos_entrada": 66,
    "motivo": "Rentabiliza su capital al 19 % (ROIC medio) y convierte en caja el 154 % de su beneficio. Cotiza un 29 % por debajo de su valor razonable estimado.",
-   "precio_actual": 54.7,
-   "precio_actual_eur": 54.7,
-   "valor_eur": 681.619937694704,
-   "rentabilidad": 0.02242990654205612
+   "precio_actual": 55.3,
+   "precio_actual_eur": 55.3,
+   "valor_eur": 689.0965732087227,
+   "rentabilidad": 0.03364485981308407
   },
   {
    "ticker": "EME",
@@ -178,10 +178,10 @@
    "potencial_entrada": 0.12097060818686711,
    "puntos_entrada": 62,
    "motivo": "Rentabiliza su capital al 31 % (ROIC medio) y convierte en caja el 116 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 684.75,
-   "precio_actual_eur": 644.22805532035,
-   "valor_eur": 670.6451366028031,
-   "rentabilidad": 0.005967704904204618
+   "precio_actual": 672.33,
+   "precio_actual_eur": 634.4531471171086,
+   "valor_eur": 660.4694005523405,
+   "rentabilidad": -0.009295899171489208
   },
   {
    "ticker": "RYA.IR",
@@ -198,10 +198,10 @@
    "potencial_entrada": 0.1189386900228484,
    "puntos_entrada": 57,
    "motivo": "Rentabiliza su capital al 18 % (ROIC medio) y convierte en caja el 97 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 26.65,
-   "precio_actual_eur": 26.65,
-   "valor_eur": 676.5676567656765,
-   "rentabilidad": 0.014851485148514643
+   "precio_actual": 26.9,
+   "precio_actual_eur": 26.9,
+   "valor_eur": 682.9144452906828,
+   "rentabilidad": 0.02437166793602419
   },
   {
    "ticker": "BR",
@@ -218,10 +218,30 @@
    "potencial_entrada": 0.11586862304840473,
    "puntos_entrada": 52,
    "motivo": "Rentabiliza su capital al 16 % (ROIC medio) y convierte en caja el 122 % de su beneficio. Cotiza un 12 % por debajo de su valor razonable estimado.",
-   "precio_actual": 196.99,
-   "precio_actual_eur": 185.3325806755104,
-   "valor_eur": 692.3237857827796,
-   "rentabilidad": 0.03848567867416963
+   "precio_actual": 196.21,
+   "precio_actual_eur": 185.15617627630462,
+   "valor_eur": 691.6648138899708,
+   "rentabilidad": 0.037497220834956435
+  },
+  {
+   "ticker": "RMD",
+   "nombre": "ResMed Inc.",
+   "sector": "Healthcare",
+   "region": "EE. UU.",
+   "moneda": "USD",
+   "fecha_entrada": "2026-12-31",
+   "precio_entrada": 237.44,
+   "precio_entrada_eur": 224.06341417382276,
+   "unidades": 3.013397244751531,
+   "importe_eur": 675.19,
+   "valor_razonable_entrada": 264.8053,
+   "potencial_entrada": 0.11525143194070075,
+   "puntos_entrada": 58,
+   "motivo": "Rentabiliza su capital al 20 % (ROIC medio) y convierte en caja el 103 % de su beneficio, no tiene deuda neta. Cotiza un 12 % por debajo de su valor razonable estimado.",
+   "precio_actual": 237.44,
+   "precio_actual_eur": 224.06341417382276,
+   "valor_eur": 675.1920749210186,
+   "rentabilidad": 0.0
   }
  ]
 }
